@@ -1,0 +1,14 @@
+'''AdvancedBungeeAnnouncer''' is a highly flexible announcer plugin for BungeeCord that supports many features.
+
+== Features ==
+
+* Ability to select sequentially and randomly-picked announcements.
+* Ability to send JSON chat.
+* Sends via chat and action bar.
+* Flexible server selection using regular expressions.
+
+== Usage ==
+
+* [[Installation]]
+* [[Usage]]
+* [[Configuration]]
