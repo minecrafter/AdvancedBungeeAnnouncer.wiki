@@ -4,7 +4,7 @@
 
 * Ability to select sequentially and randomly-picked announcements.
 * Ability to send JSON chat.
-* Sends via chat and action bar.
+* Sends via chat, boss bar (1.9+) and action bar.
 * Flexible server selection using regular expressions.
 
 == Usage ==
