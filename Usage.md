@@ -37,28 +37,6 @@ This command creates a new announcement. It accepts the following parameters:
 
 This command removes an announcement. The only parameter accepted is the name of the announcement to remove.
 
-## /announcer setline
-
-This command updates one line of an announcement. It accepts the following parameters:
-
-* `id`: The name that identifies this announcement.
-* `number`: The number of the line you wish to edit. This is zero-based; use /announcer info to get a list of all the lines in the announcement and the size.
-* All other parameters are interpreted as the new line in the announcement.
-
-## /announcer addline
-
-This command adds one line to the end of an announcement. It accepts the following parameters:
-
-* `id`: The name that identifies this announcement.
-* All other parameters are interpreted as the new line in the announcement.
-
-## /announcer removeline
-
-This command removes one line from an announcement. It accepts the following parameters:
-
-* `id`: The name that identifies this announcement.
-* `number`: The number of the line you wish to remove. This is zero-based; use /announcer info to get a list of all the lines in the announcement and the size.
-
 ## /announcer list
 
 This command lists all announcements available.
